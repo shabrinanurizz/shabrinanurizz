@@ -1,5 +1,4 @@
 <div align="center">
-  <img height="140" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXVqMjh1ZDYyMHpwNzkwdzlhYWtucWQ3anI3YXJlajdxY2Fzcnl5OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPnAiaMCws8nOsE/giphy.gif" alt="header gif" />
   <h3>Hi there, I'm Shabrina! 👋</h3>
   <p>Undergraduate Statistics & Data Science Student | Aspiring Data Scientist & ML Engineer</p>
 
